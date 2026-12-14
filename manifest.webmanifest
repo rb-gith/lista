@@ -1,0 +1,17 @@
+{
+  "name": "Lista",
+  "short_name": "Lista",
+  "description": "A shopping list on a notepad page that sorts itself by shop area and remembers what you buy.",
+  "id": "/lista/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FBF6E9",
+  "theme_color": "#FBF6E9",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
